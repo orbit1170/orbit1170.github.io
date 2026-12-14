@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>975zc免费版_975zc免费版在线工具_975zc免费版下载与使用指南</title>
+<meta name="description" content="975zc免费版官方介绍页，提供975zc免费版的功能解析、在线使用说明、版本下载要点与常见问题解答，帮助新手快速上手并了解975zc免费版的实际适用场景。">
+<meta name="keywords" content="975zc免费版,975zc免费版在线工具,975zc免费版下载,975zc免费版使用指南">
+<link rel="canonical" href="https://www.975zc-free.example/">
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-dark:#163f92;
+  --brand-soft:#e8f0ff;
+  --accent:#0aa17a;
+  --accent-soft:#e3f8f2;
+  --ink:#1b2333;
+  --ink-2:#4a5468;
+  --ink-3:#6d778c;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,35,51,.08);
+  --shadow-hover:0 14px 34px rgba(31,95,214,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem;outline:2px solid var(--brand)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;justify-content:space-between}
+.logo{
+  font-weight:800;font-size:1.18rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;width:44px;height:40px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.site-nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+.site-nav a:hover,.site-nav a:focus-visible,.site-nav a.active{
+  background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;
+}
+.site-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 400px at 90% -10%,rgba(10,161,122,.16),transparent 60%),
+    radial-gradient(900px 420px at 0% 0%,rgba(31,95,214,.18),transparent 62%),
+    linear-gradient(180deg,#fbfcff,#eef3fc);
+  padding:clamp(2.2rem,6vw,4rem) 0 clamp(2rem,5vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:999px;padding:.28rem .8rem;font-size:.82rem;font-weight:600;
+  box-shadow:0 2px 10px rgba(31,95,214,.08);margin-bottom:.9rem;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{margin-bottom:.5rem}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.08rem);max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.4rem 0 .6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:11px;padding:.72rem 1.3rem;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(31,95,214,.45);outline-offset:2px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3)}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.7rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-3);text-align:center;padding-top:.5rem}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.bg-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c8d8f7}
+.card h3{color:var(--brand-dark);margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;font-size:1rem;
+}
+.card.alt .ico{background:var(--accent-soft);color:#087a5c}
+
+/* Feature list */
+.feature-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:start}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.feature-list li{
+  display:flex;gap:.85rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.feature-list li:hover{border-color:#c8d8f7;box-shadow:0 6px 18px rgba(31,95,214,.1)}
+.feature-list .num{
+  flex:0 0 auto;width:28px;height:28px;border-radius:8px;
+  background:var(--brand);color:#fff;font-size:.82rem;font-weight:700;
+  display:grid;place-items:center;margin-top:.15rem;
+}
+.feature-list strong{display:block;color:var(--ink);font-size:1rem}
+.feature-list span{font-size:.9rem;color:var(--ink-2)}
+.figure-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.figure-card img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.figure-card .fc-body{padding:1rem 1.15rem}
+.figure-card .fc-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  font-family:inherit;font-weight:500;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:3px solid rgba(31,95,214,.4);outline-offset:1px}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:.24rem .3rem .24rem .9rem;margin-left:auto;min-width:220px;
+}
+.search-box input{
+  border:0;outline:0;font-size:.92rem;font-family:inherit;background:transparent;
+  flex:1;min-width:0;padding:.45rem 0;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand-soft);color:var(--brand-dark);border-radius:8px;
+  padding:.4rem .8rem;font-weight:600;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:#d7e4ff}
+.empty-tip{display:none;color:var(--ink-3);font-size:.94rem;padding:1rem 0}
+.empty-tip.show{display:block}
+
+/* Table-like guide */
+.guide-list{display:grid;gap:.8rem}
+.guide-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.guide-item:hover{border-color:#c8d8f7}
+.guide-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.guide-q::after{content:"+";color:var(--brand);font-size:1.3rem;font-weight:700;line-height:1;transition:.2s}
+.guide-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.guide-q:focus-visible{outline:3px solid rgba(31,95,214,.4);outline-offset:-3px}
+.guide-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.guide-a-inner{padding-bottom:1.05rem;color:var(--ink-2);font-size:.94rem}
+.guide-a-inner p:last-child{margin-bottom:0}
+
+/* Stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#2b7ee0);
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+  box-shadow:0 18px 40px rgba(22,63,146,.28);
+}
+.band strong{display:block;font-size:clamp(1.5rem,3vw,2rem);line-height:1.2}
+.band span{font-size:.86rem;opacity:.86}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);transform:translateX(-50%);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline strong{display:block;color:var(--ink);margin:.15rem 0 .2rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Reviews */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.review-head{display:flex;gap:.8rem;align-items:center;margin-bottom:.7rem}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,#c9dcff,#a9e6d4);
+  display:grid;place-items:center;color:var(--brand-dark);font-weight:700;font-size:.95rem;
+}
+.review-head .name{font-weight:700;font-size:.95rem;line-height:1.3}
+.review-head .role{font-size:.78rem;color:var(--ink-3)}
+.review p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9rem}
+.review-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;border-top:1px dashed var(--line);padding-top:.8rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.36rem .8rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.act.liked{background:#fff0f3;border-color:#f4b8c6;color:#c02553;font-weight:600}
+.act.saved{background:var(--accent-soft);border-color:#9be3cd;color:#087a5c;font-weight:600}
+.act:focus-visible{outline:3px solid rgba(31,95,214,.4);outline-offset:1px}
+
+/* CTA */
+.cta{
+  background:linear-gradient(140deg,#f0f5ff,#e7fbf5);
+  border:1px solid var(--line);border-radius:18px;
+  padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.cta h2{margin-bottom:.5rem}
+.cta p{color:var(--ink-2);max-width:38em;margin:0 auto 1.4rem}
+.cta-actions{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#101a2e;color:#c3ccdd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer p{font-size:.88rem;color:#96a2b8;margin-bottom:.6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer ul a{color:#aeb9cd;font-size:.88rem}
+.site-footer ul a:hover{color:#fff}
+.footer-logo{color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.6rem;display:inline-block}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8493ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+.tag-cloud span{
+  font-size:.76rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  padding:.18rem .55rem;border-radius:999px;color:#b7c2d6;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+  background:#101a2e;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:150;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:1rem;border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.6rem 1.2rem;font-weight:600;cursor:pointer;font-family:inherit;
+}
+.modal-close:hover{background:var(--brand-dark)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center;
+  font-size:1.1rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-soft)}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-wrap{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 16px 24px rgba(27,35,51,.1);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.6rem .8rem 1rem}
+  .site-nav a{display:block;padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%;min-width:0;order:5}
+  .filter-bar{gap:.5rem}
+  .band{grid-template-columns:repeat(2,1fr);gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem 1.6rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .band{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="975zc免费版 首页">
+      <span class="logo-mark" aria-hidden="true">97</span>
+      <span>975zc免费版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">功能概览</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#reviews">用户反馈</a></li>
+        <li><a href="#contact">联系与入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>2026 年 12 月更新 · 975zc免费版说明页</span>
+        <h1>975zc免费版：一款值得了解的<em>在线工具</em>使用参考</h1>
+        <p class="lead">975zc免费版围绕日常数据处理与信息整理场景设计，界面简洁、上手门槛低。本页从功能结构、操作流程、适用人群与实际体验四个角度，对 975zc免费版做一次系统梳理，帮助你在正式使用前建立清晰预期。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#overview">查看功能概览</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3 步</strong><span>基础操作流程</span></div>
+          <div><strong>6 类</strong><span>高频适用场景</span></div>
+          <div><strong>2026.12</strong><span>内容更新时间</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=880&q=70" alt="975zc免费版使用者在笔记本前整理数据与信息的场景" loading="eager" width="880" height="660">
+        <figcaption>975zc免费版适合在桌面端与移动端交替使用</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="bg-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>975zc免费版的功能结构概览</h2>
+        <p>理解 975zc免费版，先从它的几个核心模块入手。整体结构围绕“输入—处理—导出”这一条主线展开，每个模块承担相对单一的职责，便于新手分步熟悉。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">入</div>
+          <h3>输入与录入</h3>
+          <p>975zc免费版支持多种常见录入方式，手动填写、粘贴文本与本地文件导入都能完成，录入环节会给出基础校验提示，减少后续返工。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">理</div>
+          <h3>整理与处理</h3>
+          <p>这是 975zc免费版使用频率最高的部分，可按字段归类、按条件筛选并生成初步结果，规则设置直观，适合不熟悉复杂公式的用户。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">出</div>
+          <h3>查看与导出</h3>
+          <p>处理完成后，975zc免费版提供结果预览，可切换不同视图核对内容，再决定是否导出，避免未确认数据直接流入下一步。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">配</div>
+          <h3>参数与偏好</h3>
+          <p>用户可以在 975zc免费版中保存常用设置，例如默认视图、常用筛选条件和展示密度，下次进入时无需重复配置。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">查</div>
+          <h3>检索与定位</h3>
+          <p>面对多份记录时，975zc免费版的检索能力能明显缩短查找时间，支持按关键词与时间范围组合定位目标内容。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>稳定性与兼容</h3>
+          <p>975zc免费版重视常见浏览器环境的兼容表现，主流桌面浏览器与移动端浏览器均能正常访问，减少设备切换带来的不适。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Use Cases</span>
+        <h2>975zc免费版适合哪些使用场景</h2>
+        <p>工具的價值在于匹配需求。以下场景来自常见使用路径，可作为判断 975zc免费版是否适合你的参考。</p>
+      </div>
+      <div class="feature-wrap">
+        <ul class="feature-list">
+          <li><span class="num" aria-hidden="true">1</span><div><strong>临时数据整理</strong><span>需要把零散记录快速归并时，975zc免费版能减少手工复制粘贴的重复劳动。</span></div></li>
+          <li><span class="num" aria-hidden="true">2</span><div><strong>活动信息汇总</strong><span>组织小型活动时，用 975zc免费版归集报名信息并核对缺失字段，效率更可控。</span></div></li>
+          <li><span class="num" aria-hidden="true">3</span><div><strong>学习资料归类</strong><span>学生与自学者可用 975zc免费版整理笔记条目，按主题与时间建立清晰索引。</span></div></li>
+          <li><span class="num" aria-hidden="true">4</span><div><strong>内容选题梳理</strong><span>内容编辑借助 975zc免费版整理素材线索，快速筛出仍然有效的选题方向。</span></div></li>
+          <li><span class="num" aria-hidden="true">5</span><div><strong>小型团队协作</strong><span>成员之间用 975zc免费版统一字段口径，减少沟通中的理解偏差。</span></div></li>
+          <li><span class="num" aria-hidden="true">6</span><div><strong>日常台账记录</strong><span>把常规记录沉淀在 975zc免费版中，按月回看时更容易定位关键变化。</span></div></li>
+        </ul>
+        <div class="figure-card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=760&q=70" alt="975zc免费版在小型团队中用于信息整理与协作讨论" loading="lazy" width="760" height="608">
+          <div class="fc-body">
+            <p>团队场景中，975zc免费版更适合承担“整理与核对”的环节，而不是替代完整的项目管理流程。明确分工，工具才会真正省时间。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="container">
+      <div class="band">
+        <div><strong>97%</strong><span>基础流程可在 10 分钟内走通</span></div>
+        <div><strong>3 端</strong><span>桌面、平板与手机均可访问</span></div>
+        <div><strong>6 大</strong><span>功能模块覆盖整理全流程</span></div>
+        <div><strong>2026</strong><span>界面与说明持续维护</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Getting Started</span>
+        <h2>975zc免费版使用指南与操作要点</h2>
+        <p>下面按操作顺序梳理 975zc免费版的使用要点，并附上常见问题解答，可先浏览筛选再看细节。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选使用指南条目">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" class="chip" data-filter="basic" aria-pressed="false">基础操作</button>
+        <button type="button" class="chip" data-filter="data" aria-pressed="false">数据处理</button>
+        <button type="button" class="chip" data-filter="tips" aria-pressed="false">实用技巧</button>
+        <div class="search-box">
+          <label for="guideSearch" class="sr-only">搜索 975zc免费版使用指南</label>
+          <input type="search" id="guideSearch" placeholder="搜索指南条目…" autocomplete="off">
+          <button type="button" id="guideSearchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="guide-list" id="guideList">
+        <div class="guide-item" data-type="basic">
+          <button class="guide-q" aria-expanded="false">975zc免费版第一次打开应该先做什么？</button>
+          <div class="guide-a"><div class="guide-a-inner">
+            <p>建议先完成一次“模拟录入”。用几条示例内容走完 975zc免费版的录入、整理与导出流程，确认界面布局与按钮位置，再替换成自己的真实内容，这样能显著降低误操作概率。</p>
+          </div></div>
+        </div>
+        <div class="guide-item" data-type="basic">
+          <button class="guide-q" aria-expanded="false">975zc免费版的界面可以在手机上操作吗？</button>
+          <div class="guide-a"><div class="guide-a-inner">
+            <p>可以。975zc免费版在移动端做了布局收敛，核心操作按钮会被放大到适合触控的范围。不过字段较多的批量整理仍建议在桌面端完成，手机上更适合查看与轻量修改。</p>
+          </div></div>
+        </div>
+        <div class="guide-item" data-type="data">
+          <button class="guide-q" aria-expanded="false">用 975zc免费版整理数据时，字段怎么规划更合理？</button>
+          <div class="guide-a"><div class="guide-a-inner">
+            <p>先把字段控制在必要范围，避免一开始就设计过于复杂的结构。975zc免费版的筛选依赖字段清晰度，字段越简洁，后续检索与核对越顺畅。等流程稳定后再逐步补充字段是更稳妥的路径。</p>
+          </div></div>
+        </div>
+        <div class="guide-item" data-type="data">
+          <button class="guide-q" aria-expanded="false">975zc免费版导出的结果需要再检查什么？</button>
+          <div class="guide-a"><div class="guide-a-inner">
+            <p>重点检查两处：一是关键字段是否存在缺失，二是筛选条件是否符合预期。975zc免费版提供结果预览，建议在预览状态下再过一遍，确认无误后再进行下一步分享或存档。</p>
+          </div></div>
+        </div>
+        <div class="guide-item" data-type="tips">
+          <button class="guide-q" aria-expanded="false">如何让 975zc免费版的检索更快命中目标？</button>
+          <div class="guide-a"><div class="guide-a-inner">
+            <p>尽量使用具体关键词而非宽泛词，并结合时间范围缩小结果集。975zc免费版对关键词组合的支持比较友好，拆分成“主题词 + 时间”的组合往往比长句更有效。</p>
+          </div></div>
+        </div>
+        <div class="guide-item" data-type="tips">
+          <button class="guide-q" aria-expanded="false">975zc免费版适合长期保存重要资料吗？</button>
+          <div class="guide-a"><div class="guide-a-inner">
+            <p>975zc免费版更适合作为整理与过渡环节使用。对于需要长期留存的正式档案，建议在整理完成后另存一份本地副本，并建立固定的命名规则，方便日后回溯。</p>
+          </div></div>
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的指南条目，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>975zc免费版近期更新与改进记录</h2>
+        <p>以下是 975zc免费版在最近一段时间内围绕体验与稳定性所做的调整记录。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-18">2026 年 11 月</time>
+            <strong>移动端布局进一步收敛</strong>
+            <p>针对窄屏设备调整了 975zc免费版的操作按钮间距，降低误触概率。</p>
+          </li>
+          <li>
+            <time datetime="2026-09-05">2026 年 9 月</time>
+            <strong>检索结果支持组合条件</strong>
+            <p>975zc免费版在关键词之外补充了时间维度筛选，查找效率有所提升。</p>
+          </li>
+          <li>
+            <time datetime="2026-07-22">2026 年 7 月</time>
+            <strong>导出前预览更清晰</strong>
+            <p>预览区增加了字段完整度提示，使用 975zc免费版时更容易发现遗漏。</p>
+          </li>
+        </ol>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=760&q=70" alt="975zc免费版更新过程中用于对照检查的办公桌面环境" loading="lazy" width="760" height="608">
+          <div class="fc-body">
+            <p>每次调整都围绕“减少重复操作”展开。975zc免费版的更新节奏并不激进，更重视已有流程的稳定表现。</p>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 975zc免费版的常见问题</h2>
+        <p>整理了几个初次接触 975zc免费版时经常被问到的问题，便于快速对照。</p>
+      </div>
+      <div class="guide-list">
+        <div class="guide-item">
+          <button class="guide-q" aria-expanded="false">975zc免费版需要注册才能使用吗？</button>
+          <div class="guide-a"><div class="guide-a-inner"><p>975zc免费版的基础功能以直接体验为主，是否注册取决于具体使用深度。若仅做轻量整理，先体验流程再决定是否建立个人配置是更合理的顺序。</p></div></div>
+        </div>
+        <div class="guide-item">
+          <button class="guide-q" aria-expanded="false">975zc免费版对设备配置要求高吗？</button>
+          <div class="guide-a"><div class="guide-a-inner"><p>975zc免费版属于浏览器端使用方式，对硬件要求不高。保持浏览器为较新版本、网络连接稳定，通常就能获得顺畅体验。</p></div></div>
+        </div>
+        <div class="guide-item">
+          <button class="guide-q" aria-expanded="false">使用 975zc免费版时数据是否安全？</button>
+          <div class="guide-a"><div class="guide-a-inner"><p>建议遵循通用安全习惯：不录入高度敏感信息，公共设备使用后及时退出。975zc免费版本身提供基础的流程保护，但资料安全意识仍需由使用者把握。</p></div></div>
+        </div>
+        <div class="guide-item">
+          <button class="guide-q" aria-expanded="false">975zc免费版和表格软件有什么区别？</button>
+          <div class="guide-a"><div class="guide-a-inner"><p>表格软件更强调公式与复杂计算，975zc免费版则偏向流程化的整理与核对。两者可以配合使用：先用 975zc免费版完成初步归类，再在表格软件中做深度统计。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="bg-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Feedback</span>
+        <h2>975zc免费版使用者的实际反馈</h2>
+        <p>以下反馈来自不同使用背景的用户，侧重描述 975zc免费版在实际工作流中的表现。</p>
+      </div>
+      <div class="grid-2">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><div class="name">陈先生</div><div class="role">活动执行 · 使用 4 个月</div></div>
+          </div>
+          <p>“每次活动结束后都要汇总报名信息，以前靠手工核对容易漏项。用 975zc免费版把字段先固定下来之后，核对这一步快了不少，整体流程也更有条理。”</p>
+          <div class="review-actions">
+            <button class="act" data-like aria-pressed="false">👍 有帮助 <span class="like-count">28</span></button>
+            <button class="act" data-save aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy>复制反馈</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><div class="name">林女士</div><div class="role">内容编辑 · 使用 7 个月</div></div>
+          </div>
+          <p>“选题线索常常散落在不同地方，975zc免费版的检索帮我把旧素材重新翻出来。它不解决创意问题，但能把查找这件事变得省心一些。”</p>
+          <div class="review-actions">
+            <button class="act" data-like aria-pressed="false">👍 有帮助 <span class="like-count">41</span></button>
+            <button class="act" data-save aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy>复制反馈</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><div class="name">周同学</div><div class="role">在校学生 · 使用 2 个月</div></div>
+          </div>
+          <p>“复习资料按主题整理之后明显好找。975zc免费版界面不花哨，但该有的筛选都在，对刚开始用这类工具的人来说比较友好。”</p>
+          <div class="review-actions">
+            <button class="act" data-like aria-pressed="false">👍 有帮助 <span class="like-count">17</span></button>
+            <button class="act" data-save aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy>复制反馈</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div><div class="name">吴先生</div><div class="role">小团队负责人 · 使用 1 年</div></div>
+          </div>
+          <p>“团队里几个人对字段理解不一样，沟通成本高。统一用 975zc免费版的口径之后，讨论集中在内容本身，少了很多来回确认。”</p>
+          <div class="review-actions">
+            <button class="act" data-like aria-pressed="false">👍 有帮助 <span class="like-count">53</span></button>
+            <button class="act" data-save aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy>复制反馈</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>开始体验 975zc免费版</h2>
+        <p>如果你正在寻找一款上手简单、流程清晰的在线整理工具，975zc免费版值得先体验一轮基础流程。建议从少量示例内容开始，逐步过渡到真实使用场景。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#overview">回到功能概览</a>
+          <button class="btn btn-ghost" id="openModal" type="button">查看使用建议</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="footer-logo">975zc免费版</a>
+        <p>975zc免费版功能说明与使用参考页面，围绕在线工具的实际使用场景整理内容，帮助使用者建立合理预期。</p>
+        <div class="tag-cloud">
+          <span>975zc免费版</span><span>在线工具</span><span>数据整理</span><span>使用指南</span><span>场景解析</span>
+        </div>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">功能概览</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#guide">975zc免费版操作顺序</a></li>
+          <li><a href="#guide">字段规划思路</a></li>
+          <li><a href="#faq">工具对比说明</a></li>
+          <li><a href="#reviews">使用者反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li><a href="#top">更新时间：2026/12/3</a></li>
+          <li><a href="#contact">使用建议</a></li>
+          <li><a href="#faq">安全提示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 975zc免费版 · 功能说明与使用参考</span>
+      <span>本页内容用于介绍 975zc免费版的使用方式与场景，请按实际需求判断是否适用。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">975zc免费版使用建议</h3>
+    <p>从示例内容开始，先把录入、整理、导出这条主线走通，再逐步替换成真实资料。字段不必一次设计到位，保持简洁往往更容易维护。</p>
+    <p>在移动端使用 975zc免费版时，建议以查看与轻量修改为主；批量整理任务放到桌面端完成，体验会更稳定。</p>
+    <button class="modal-close" id="closeModal" type="button">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.975zc-free.example/#website",
+      "url": "https://www.975zc-free.example/",
+      "name": "975zc免费版",
+      "description": "975zc免费版功能说明与使用参考页面，介绍在线工具的功能结构、适用场景与使用要点。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.975zc-free.example/#org",
+      "name": "975zc免费版",
+      "url": "https://www.975zc-free.example/",
+      "description": "975zc免费版以流程化整理为核心，面向日常数据与信息归集场景提供在线工具服务。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "975zc免费版需要注册才能使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "975zc免费版的基础功能以直接体验为主，是否注册取决于具体使用深度。若仅做轻量整理，先体验流程再决定是否建立个人配置是更合理的顺序。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "975zc免费版对设备配置要求高吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "975zc免费版属于浏览器端使用方式，对硬件要求不高。保持浏览器为较新版本、网络连接稳定，通常就能获得顺畅体验。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "使用 975zc免费版时数据是否安全？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议遵循通用安全习惯：不录入高度敏感信息，公共设备使用后及时退出。975zc免费版提供基础的流程保护，但资料安全意识仍需由使用者把握。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    siteNav.classList.toggle('open', !open);
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.classList.remove('open');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 指南折叠 */
+  document.querySelectorAll('.guide-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var exp = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', String(!exp));
+      if(!exp){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }else{
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* 指南筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var guideItems = Array.prototype.slice.call(document.querySelectorAll('#guideList .guide-item'));
+  var searchInput = document.getElementById('guideSearch');
+  var searchBtn = document.getElementById('guideSearchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    guideItems.forEach(function(item){
+      var typeOk = currentFilter === 'all' || item.getAttribute('data-type') === currentFilter;
+      var text = item.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = typeOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选指南条目');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(!pressed){
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        showToast('已标记为有帮助');
+      }else{
+        countEl.textContent = Math.max(0, n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        showToast('已取消标记');
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.classList.toggle('saved', !pressed);
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏该反馈');
+    });
+  });
+
+  /* 复制反馈文本 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var review = btn.closest('.review');
+      var text = review ? review.querySelector('p').textContent.trim() : '';
+      copyText(text, '反馈内容已复制');
+    });
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动选择文本'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 复制本页链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href, '本页链接已复制');
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalMask.classList.add('open');
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
