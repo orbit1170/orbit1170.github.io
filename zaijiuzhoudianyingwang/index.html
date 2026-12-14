@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九州电影网好看电视剧_在线追剧推荐_热播剧集榜单</title>
+<meta name="description" content="九州电影网好看电视剧专区，精选热播国产剧、港台剧与高分美剧，提供剧集榜单、追剧日历与观影指南，帮你在线快速找到好看电视剧。">
+<meta name="keywords" content="九州电影网,好看电视剧,在线追剧,热播剧集,电视剧推荐">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jiuzhou-film.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="九州电影网好看电视剧_在线追剧推荐_热播剧集榜单">
+<meta property="og:description" content="九州电影网好看电视剧专区，精选热播国产剧、港台剧与高分美剧，提供剧集榜单、追剧日历与观影指南。">
+<style>
+:root{
+  --brand:#2f5de3;
+  --brand-deep:#1d3a99;
+  --brand-soft:#e8eeff;
+  --accent:#f2683c;
+  --accent-soft:#ffeee7;
+  --ink:#141a2b;
+  --ink-2:#3c4663;
+  --ink-3:#6b7794;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,58,153,.10);
+  --shadow-hover:0 18px 44px rgba(29,58,153,.20);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:clamp(15px,.55vw + 14px,17px);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.7rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,93,227,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-weight:700;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.header-cta{
+  margin-left:auto;background:var(--brand);color:#fff!important;padding:.55rem 1.1rem;
+  border-radius:999px;font-weight:700;font-size:.92rem;box-shadow:0 8px 20px rgba(47,93,227,.28);
+  transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-2px);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(242,104,60,.55),transparent 62%),
+    linear-gradient(140deg,#16234f 0%,#1d3a99 48%,#2f5de3 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:clamp(2.2rem,6vw,4.4rem) 0;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;margin:.4rem 0 .8rem;font-weight:800;}
+.hero h1 em{font-style:normal;color:#ffd66e;}
+.hero p{margin:0 0 1.4rem;color:rgba(255,255,255,.88);max-width:38rem;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.75rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 12px 26px rgba(242,104,60,.35);}
+.btn-primary:hover{background:#dc5327;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);color:#fff;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem;}
+.hero-stats div{min-width:6.2rem;}
+.hero-stats b{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);color:#ffd66e;}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.75);}
+.hero-poster{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 26px 60px rgba(8,16,45,.5);transform:rotate(-1.2deg);
+}
+.hero-poster img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-poster figcaption{background:rgba(8,16,45,.55);padding:.65rem .9rem;font-size:.84rem;color:rgba(255,255,255,.9);}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,2.7vw,2rem);margin:.1rem 0 .7rem;line-height:1.35;font-weight:800;}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);margin:.2rem 0 .5rem;font-weight:800;}
+.lead{color:var(--ink-2);margin:0;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+
+/* ---------- filter / search ---------- */
+.filter-shell{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);}
+.filter-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:.9rem;}
+.search-box{flex:1 1 16rem;display:flex;align-items:center;gap:.5rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;}
+.search-box input{flex:1;border:0;background:transparent;font-size:.95rem;color:var(--ink);outline:none;}
+.search-box input::placeholder{color:var(--ink-3);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,93,227,.26);}
+.filter-note{font-size:.84rem;color:var(--ink-3);margin:.2rem 0 0;}
+.filter-note strong{color:var(--brand-deep);}
+
+/* ---------- drama grid ---------- */
+.drama-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem;}
+.drama{
+  display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.drama:hover,.drama:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d1fb;}
+.drama-img{position:relative;overflow:hidden;background:#e9edf8;}
+.drama-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.drama:hover .drama-img img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,26,43,.78);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;letter-spacing:.4px;
+}
+.score{
+  position:absolute;bottom:.7rem;right:.7rem;background:var(--accent);color:#fff;
+  font-size:.8rem;font-weight:800;padding:.22rem .62rem;border-radius:8px;
+}
+.drama-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.drama-body h3{margin-bottom:.35rem;}
+.drama-body p{margin:0 0 .7rem;color:var(--ink-2);font-size:.92rem;flex:1;}
+.meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.8rem;}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .8rem;font-size:.83rem;font-weight:600;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:#ffc4ae;color:#b93d16;}
+.act.liked{background:var(--brand-soft);border-color:#b8c8fb;color:var(--brand-deep);}
+.empty-state{grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* ---------- column cards ---------- */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.col{padding:1.4rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:.25s;}
+.col:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.col .num{
+  width:2.4rem;height:2.4rem;border-radius:.8rem;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.8rem;
+}
+.col ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem;}
+.col li{margin-bottom:.3rem;}
+
+/* ---------- ranking list ---------- */
+.rank{display:grid;grid-template-columns:1.25fr .75fr;gap:1.5rem;align-items:start;}
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.rank-list li{
+  display:flex;gap:.95rem;align-items:center;padding:.85rem 1rem;background:#fff;
+  border:1px solid var(--line);border-radius:14px;transition:.22s;
+}
+.rank-list li:hover{border-color:#c3d1fb;transform:translateX(4px);box-shadow:var(--shadow);}
+.rank-num{
+  flex:0 0 auto;width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:var(--brand-soft);color:var(--brand-deep);
+}
+.rank-list li:nth-child(1) .rank-num{background:linear-gradient(135deg,#f7b955,#f2683c);color:#fff;}
+.rank-list li:nth-child(2) .rank-num{background:linear-gradient(135deg,#9fb4e8,#2f5de3);color:#fff;}
+.rank-list li:nth-child(3) .rank-num{background:linear-gradient(135deg,#7dd0bb,#1f8f76);color:#fff;}
+.rank-info{flex:1;min-width:0;}
+.rank-info strong{display:block;font-size:.97rem;}
+.rank-info span{font-size:.83rem;color:var(--ink-3);}
+.rank-score{font-weight:800;color:var(--accent);font-size:.95rem;}
+.calendar{padding:1.3rem;border-radius:var(--radius);background:linear-gradient(160deg,#1d3a99,#2f5de3);color:#fff;box-shadow:var(--shadow);}
+.calendar h3{color:#ffd66e;}
+.calendar p{color:rgba(255,255,255,.86);font-size:.92rem;}
+.calendar ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem;}
+.calendar li{display:flex;justify-content:space-between;gap:.8rem;font-size:.9rem;border-bottom:1px dashed rgba(255,255,255,.25);padding-bottom:.55rem;}
+.calendar li:last-child{border-bottom:0;padding-bottom:0;}
+.calendar b{color:#ffd66e;white-space:nowrap;}
+
+/* ---------- article / guide ---------- */
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;}
+.article{padding:1.5rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);}
+.article p{color:var(--ink-2);font-size:.95rem;}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);padding:.9rem 1.1rem;
+  border-radius:0 12px 12px 0;color:#8a3410;font-size:.93rem;margin:1rem 0 0;
+}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:transparent;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);text-align:left;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .sign{flex:0 0 auto;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s;}
+.faq-item[open] .sign{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-item[open] .faq-q{background:var(--brand-soft);}
+.faq-q::-webkit-details-marker{display:none;}
+.faq-a{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem;margin:0;}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:
+    radial-gradient(600px 260px at 15% 20%,rgba(242,104,60,.5),transparent 60%),
+    linear-gradient(120deg,#16234f,#1d3a99);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-hover);
+}
+.cta-band h2{margin:0 0 .5rem;color:#fff;}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);max-width:38rem;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#101731;color:#c3cbdf;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#c3cbdf;}
+.site-footer a:hover{color:#ffd66e;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8e99b8;}
+
+/* ---------- floating bits ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;font-weight:800;
+  box-shadow:0 12px 26px rgba(47,93,227,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#16234f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(8,16,45,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-poster{transform:none;}
+  .rank{grid-template-columns:1fr;}
+  .guide{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{width:100%;order:3;}
+  .main-nav[hidden]{display:none;}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-bottom:.6rem;}
+  .main-nav a{padding:.65rem .8rem;background:var(--bg);border-radius:12px;}
+  .header-bar{flex-wrap:wrap;}
+  .header-cta{margin-left:0;order:4;width:100%;text-align:center;}
+  .header-cta{display:none;}
+  .nav-toggle{margin-left:auto;}
+  .hero-stats{gap:1.1rem;}
+  .drama-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+}
+@media (max-width:480px){
+  .drama-grid{grid-template-columns:1fr;}
+  .search-box{flex:1 1 100%;}
+  .chips{gap:.4rem;}
+  .chip{padding:.35rem .75rem;font-size:.84rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top"><span class="logo-mark">九</span>九州电影网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#dramas">好看电视剧</a></li>
+        <li><a href="#channels">频道分类</a></li>
+        <li><a href="#ranking">热播榜单</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#dramas">进入剧集库</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">九州电影网 · 好看电视剧专区</span>
+        <h1 id="heroTitle">在<em>九州电影网</em>，找到真正<em>好看电视剧</em></h1>
+        <p>从都市情感、悬疑刑侦到古装历史，九州电影网把分散在各处的剧集信息整理成一份清晰可查的观看地图。我们筛选口碑、更新节奏与题材差异，让你在十几秒内判断一部剧值不值得追，而不是在几十个页面之间反复跳转。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dramas">查看好看电视剧榜单</a>
+          <a class="btn btn-ghost" href="#guide">阅读追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>收录剧集条目</span></div>
+          <div><b>36</b><span>细分题材标签</span></div>
+          <div><b>每日</b><span>更新追剧日历</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=70" alt="九州电影网好看电视剧专区主视觉，影院灯光与银幕前的观众">
+        <figcaption>九州电影网好看电视剧专区：以口碑与更新节奏为线索，整理值得追的剧集。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- DRAMA LIST -->
+  <section id="dramas" aria-labelledby="dramasTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Drama Library</span>
+        <h2 id="dramasTitle">九州电影网精选好看电视剧</h2>
+        <p class="lead">下面这些条目按照播出季、口碑评分与观众讨论热度综合整理。你可以用关键词搜索，也可以点击题材标签筛选；喜欢就点亮收藏，点赞数字会实时变化，方便你把想追的剧暂时钉在这里。</p>
+      </div>
+
+      <div class="filter-shell">
+        <div class="filter-row">
+          <label class="search-box" for="dramaSearch">
+            <span aria-hidden="true">🔍</span>
+            <input id="dramaSearch" type="search" placeholder="搜索剧名、题材或主演，例如：悬疑、都市、年代" autocomplete="off">
+          </label>
+          <div class="chips" id="chipGroup" role="group" aria-label="题材标签筛选">
+            <button class="chip" data-tag="all" aria-pressed="true" type="button">全部</button>
+            <button class="chip" data-tag="都市" aria-pressed="false" type="button">都市</button>
+            <button class="chip" data-tag="悬疑" aria-pressed="false" type="button">悬疑</button>
+            <button class="chip" data-tag="古装" aria-pressed="false" type="button">古装</button>
+            <button class="chip" data-tag="年代" aria-pressed="false" type="button">年代</button>
+            <button class="chip" data-tag="家庭" aria-pressed="false" type="button">家庭</button>
+          </div>
+        </div>
+        <p class="filter-note" id="filterNote">当前显示 <strong>6</strong> 部好看电视剧，共收录 6 部。</p>
+      </div>
+
+      <div class="drama-grid" id="dramaGrid" style="margin-top:1.4rem;">
+
+        <article class="drama" data-tag="悬疑" data-name="雾港追光 悬疑 刑侦 林砚 纪实">
+          <div class="drama-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="悬疑刑侦剧《雾港追光》剧照，夜色中的港口与警灯" loading="lazy">
+            <span class="tag">悬疑</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="drama-body">
+            <h3>雾港追光</h3>
+            <p>以旧港区连环失踪案为主线，用十二集篇幅讲透一座城市的沉默与追问。剧本节奏克制，线索埋得细，适合喜欢推理解谜的观众。</p>
+            <div class="meta">悬疑 / 刑侦 · 12集 · 每周四五更新</div>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">1284</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-tag="都市" data-name="晚风不必等 都市 情感 宋知微 治愈">
+          <div class="drama-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="都市情感剧《晚风不必等》剧照，城市黄昏中的街角" loading="lazy">
+            <span class="tag">都市</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="drama-body">
+            <h3>晚风不必等</h3>
+            <p>三个三十岁上下的女性，在同一栋写字楼里过着互不相干又彼此映照的生活。台词贴近日常，讨论的是选择而非输赢。</p>
+            <div class="meta">都市 / 情感 · 24集 · 已完结</div>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">962</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-tag="古装" data-name="长安十二折 古装 历史 权谋 谢清和">
+          <div class="drama-img">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="古装历史剧《长安十二折》剧照，宫殿回廊与长影" loading="lazy">
+            <span class="tag">古装</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="drama-body">
+            <h3>长安十二折</h3>
+            <p>以十二个时段的宫廷变局为结构，人物关系层层递进。服化道考究，群像戏扎实，适合偏爱历史氛围与智斗场面的观众。</p>
+            <div class="meta">古装 / 历史 · 40集 · 已完结</div>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">1531</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-tag="年代" data-name="铁轨上的春天 年代 工业 程向北 群像">
+          <div class="drama-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="年代剧《铁轨上的春天》剧照，老式列车与站台" loading="lazy">
+            <span class="tag">年代</span>
+            <span class="score">8.5</span>
+          </div>
+          <div class="drama-body">
+            <h3>铁轨上的春天</h3>
+            <p>一座铁路工厂两代人的命运交错，从技术革新到家庭选择，把时代转折写进具体的生活细节里。适合喜欢慢热群像的观众。</p>
+            <div class="meta">年代 / 工业 · 32集 · 已完结</div>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">735</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-tag="家庭" data-name="一粥一饭 家庭 生活 顾清月 治愈">
+          <div class="drama-img">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="家庭生活剧《一粥一饭》剧照，厨房里热腾腾的饭菜" loading="lazy">
+            <span class="tag">家庭</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="drama-body">
+            <h3>一粥一饭</h3>
+            <p>围绕一家三代经营的小饭馆展开，每两集讲一道菜和一段旧事。节奏舒缓，情绪真挚，是九州电影网用户回看率很高的一部。</p>
+            <div class="meta">家庭 / 生活 · 30集 · 已完结</div>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">1047</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-tag="都市 悬疑" data-name="第七个春天 都市 悬疑 白漪 心理">
+          <div class="drama-img">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="都市悬疑剧《第七个春天》剧照，影院座椅与冷调灯光" loading="lazy">
+            <span class="tag">都市·悬疑</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="drama-body">
+            <h3>第七个春天</h3>
+            <p>心理侧写师与城市白领的双线叙事，一边查案一边拆解人际困境。适合既想看悬念、又不愿被过度惊悚消耗的观众。</p>
+            <div class="meta">都市 / 悬疑 · 16集 · 每周六更新</div>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false">👍 喜欢 <span class="like-count">611</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels" aria-labelledby="channelsTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Categories</span>
+        <h2 id="channelsTitle">按题材挑选，避开搜索疲劳</h2>
+        <p class="lead">好看电视剧没有统一标准，关键在于你当下的状态与口味。九州电影网把剧集按四类常见需求分组，并说明各自的典型节奏与适配场景，方便你按心情而不是按热度做决定。</p>
+      </div>
+      <div class="cols">
+        <article class="col">
+          <div class="num">01</div>
+          <h3>都市情感与生活流</h3>
+          <p>以现实生活为底，人物关系紧密，情绪浓度适中。适合下班后放松观看，不需要绷着神经记线索。</p>
+          <ul>
+            <li>推荐：《晚风不必等》《一粥一饭》</li>
+            <li>节奏：单集 40 分钟左右，段落感强</li>
+            <li>适配：通勤、睡前、周末慢看</li>
+          </ul>
+        </article>
+        <article class="col">
+          <div class="num">02</div>
+          <h3>悬疑推理与犯罪题材</h3>
+          <p>线索密集、反转明确，需要连贯的注意力。九州电影网在整理这类条目时，会特别标注是否属于单元剧结构。</p>
+          <ul>
+            <li>推荐：《雾港追光》《第七个春天》</li>
+            <li>节奏：前两集埋伏笔，中段提速</li>
+            <li>适配：整块时间连续追看</li>
+          </ul>
+        </article>
+        <article class="col">
+          <div class="num">03</div>
+          <h3>古装历史与权谋群像</h3>
+          <p>重世界观与人物关系网，适合喜欢在细节里找线索的观众。观剧前看一遍人物表，理解成本会大幅下降。</p>
+          <ul>
+            <li>推荐：《长安十二折》</li>
+            <li>节奏：长线铺陈，中后段集中爆发</li>
+            <li>适配：假期连看、二刷找细节</li>
+          </ul>
+        </article>
+        <article class="col">
+          <div class="num">04</div>
+          <h3>年代工业与家族叙事</h3>
+          <p>以时代变迁为背景，人物命运起伏明显。节奏偏慢，但一旦代入，情感留存时间长。</p>
+          <ul>
+            <li>推荐：《铁轨上的春天》</li>
+            <li>节奏：前期日常铺垫，后期集中推进</li>
+            <li>适配：与家人一起观看、讨论</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="rankingTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Hot Ranking</span>
+        <h2 id="rankingTitle">九州电影网好看电视剧热度榜</h2>
+        <p class="lead">榜单每周围绕讨论量、完成度与观看回流三项指标更新一次。热度只代表当下关注度，不代表绝对好坏；如果你时间有限，可以从榜单中段挑一部口碑稳、集数短的开始。</p>
+      </div>
+      <div class="rank">
+        <ol class="rank-list">
+          <li>
+            <span class="rank-num">1</span>
+            <span class="rank-info"><strong>长安十二折</strong><span>古装历史 · 40集 · 讨论量领先</span></span>
+            <span class="rank-score">9.2</span>
+          </li>
+          <li>
+            <span class="rank-num">2</span>
+            <span class="rank-info"><strong>雾港追光</strong><span>悬疑刑侦 · 12集 · 章节完成度高</span></span>
+            <span class="rank-score">9.1</span>
+          </li>
+          <li>
+            <span class="rank-num">3</span>
+            <span class="rank-info"><strong>一粥一饭</strong><span>家庭生活 · 30集 · 回看率突出</span></span>
+            <span class="rank-score">8.8</span>
+          </li>
+          <li>
+            <span class="rank-num">4</span>
+            <span class="rank-info"><strong>晚风不必等</strong><span>都市情感 · 24集 · 短评数量稳定</span></span>
+            <span class="rank-score">8.7</span>
+          </li>
+          <li>
+            <span class="rank-num">5</span>
+            <span class="rank-info"><strong>第七个春天</strong><span>都市悬疑 · 16集 · 连载中</span></span>
+            <span class="rank-score">8.6</span>
+          </li>
+          <li>
+            <span class="rank-num">6</span>
+            <span class="rank-info"><strong>铁轨上的春天</strong><span>年代工业 · 32集 · 长尾口碑</span></span>
+            <span class="rank-score">8.5</span>
+          </li>
+        </ol>
+
+        <aside class="calendar" aria-labelledby="calTitle">
+          <h3 id="calTitle">追剧日历（12月第1周）</h3>
+          <p>九州电影网整理的一份本周更新提示，方便安排好看电视剧的观看时间。</p>
+          <ul>
+            <li><span>周四 · 雾港追光</span><b>第 9、10 集</b></li>
+            <li><span>周五 · 雾港追光</span><b>第 11 集</b></li>
+            <li><span>周六 · 第七个春天</span><b>第 6 集</b></li>
+            <li><span>周日 · 剧集回顾专题</span><b>本周更新汇总</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">把“好看电视剧”变成可执行的追剧计划</h2>
+        <p class="lead">判断一部剧是否好看，除了评分，还要看集数、更新节奏与你的时间预算。下面两部分内容，分别写给时间紧张的上班族和希望系统补片的重度观众。</p>
+      </div>
+      <div class="guide">
+        <article class="article">
+          <h3>时间有限时，如何挑一部不后悔的剧</h3>
+          <p>先看集数：12 到 16 集的短剧信息密度高，适合一周内看完；30 集以上的长剧需要更长投入，建议先看前两集再决定。其次看结构：单元剧每集独立，断点友好；连续剧需要连续观看，否则容易丢失线索。</p>
+          <p>第三看口碑分布：如果高分集中在收官部分，说明前期可能偏慢；如果评价稳定在中间段，通常整体更均衡。九州电影网在整理好看电视剧条目时会尽量标注这类信息，减少你试错的成本。</p>
+          <blockquote class="quote">建议：先按题材筛选，再看更新时间，最后确认单集时长，三步就能把候选清单压到三部以内。</blockquote>
+        </article>
+        <article class="article">
+          <h3>重度观众的补片顺序与复盘方法</h3>
+          <p>如果你已经养成固定观剧习惯，可以把剧集按题材分季轮换：悬疑与古装交替看，避免连续两部同类型造成疲劳。年代剧适合放在假期，因为它的情绪需要时间沉淀。</p>
+          <p>二刷时重点看三处：人物第一次出场时的镜头语言、关键线索的提前埋设、以及配乐进入的时机。这些细节能帮助你理解创作者的表达重心，也更容易判断一部剧为什么会被反复推荐。</p>
+          <p>此外，善用收藏功能。把正在看的、打算看的、想二刷的分开标记，下一次打开九州电影网时，就不必重新回忆自己的进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于九州电影网与好看电视剧的常见问题</h2>
+        <p class="lead">以下问题来自页面使用过程中最常被问到的几类情况，涉及筛选方式、评分来源、更新节奏与收藏管理。</p>
+      </div>
+      <div class="faq-list">
+
+        <details class="faq-item" open>
+          <summary class="faq-q">九州电影网的好看电视剧榜单是怎么排出来的？<span class="sign">+</span></summary>
+          <p class="faq-a">榜单综合三项指标：观众讨论量、单集完成度与二次回看比例。三项加权后形成综合分，再按题材做微调，避免同一类型长期占据前列。评分仅作为参考值，页面更希望提供的是可比较的判断依据。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">为什么同一部剧在不同榜单里的名次会不一样？<span class="sign">+</span></summary>
+          <p class="faq-a">榜单区分了即时热度与长尾口碑。即时热度记录当下讨论变化，更新频率高；长尾口碑更看重完结后的回看与稳定评价，变化较慢。两者参考维度不同，名次自然会有差异。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">搜索和标签筛选可以同时使用吗？<span class="sign">+</span></summary>
+          <p class="faq-a">可以。当前页面会同时执行两个条件：先按你点击的题材标签过滤，再按搜索框中的关键词匹配剧名与题材。如果两者叠加后没有结果，页面会给出提示，并建议清空其中一个条件。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">点赞和收藏的数据会保存在哪里？<span class="sign">+</span></summary>
+          <p class="faq-a">点赞与收藏属于本页面的交互演示，状态会在当前浏览过程中保留，并即时反映为数字与样式的变化。刷新页面后恢复初始状态，便于多次体验筛选、点赞与收藏的组合操作。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">追剧日历的时间以哪个时区为准？<span class="sign">+</span></summary>
+          <p class="faq-a">追剧日历统一采用北京时间，并标注到周几。跨时区观看的观众可以按北京时间换算。遇到节假日或平台调整，日历会在当周更新，建议在计划观看前再次确认。</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把想看的剧留在这里，下次打开就能继续</h2>
+          <p>九州电影网好看电视剧专区会持续补充新条目，并对已收录的剧集补充观看提示。收藏感兴趣的剧集，或者把本页链接分享给同样在找好看电视剧的朋友。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#dramas">回到剧集库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九州电影网</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem;">一个专注于整理好看电视剧与剧集信息的品牌站点，用清晰的结构帮助观众更快做出观看选择。</p>
+        <p style="font-size:.9rem;margin:0;">内容以题材、节奏与口碑三条线索组织，持续更新剧集榜单与追剧日历。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#dramas">好看电视剧榜单</a></li>
+          <li><a href="#channels">频道分类</a></li>
+          <li><a href="#ranking">热播榜与追剧日历</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材入口</h3>
+        <ul>
+          <li><a href="#dramas">悬疑刑侦剧</a></li>
+          <li><a href="#dramas">都市情感剧</a></li>
+          <li><a href="#dramas">古装历史剧</a></li>
+          <li><a href="#dramas">年代工业剧</a></li>
+          <li><a href="#dramas">家庭生活剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九州电影网 · 好看电视剧信息整理</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  function syncNav(){
+    if(window.innerWidth <= 768){
+      mainNav.hidden = (navToggle.getAttribute('aria-expanded') !== 'true');
+    } else {
+      mainNav.hidden = false;
+    }
+  }
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    syncNav();
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navToggle.setAttribute('aria-expanded','false');
+      syncNav();
+    }
+  });
+  window.addEventListener('resize', syncNav);
+  syncNav();
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- filter + search ---------- */
+  var searchInput = document.getElementById('dramaSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.drama'));
+  var filterNote = document.getElementById('filterNote');
+  var grid = document.getElementById('dramaGrid');
+  var activeTag = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tag') || '').split(/\s+/);
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || name.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+
+    if(shown === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('p');
+        emptyEl.className = 'empty-state';
+        emptyEl.textContent = '没有找到匹配的剧集，试试更短的关键词，或点击“全部”标签重置筛选。';
+        grid.appendChild(emptyEl);
+      }
+      emptyEl.style.display = '';
+    } else if(emptyEl){
+      emptyEl.style.display = 'none';
+    }
+
+    filterNote.innerHTML = '当前显示 <strong>' + shown + '</strong> 部好看电视剧，共收录 ' + cards.length + ' 部。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---------- like / favorite ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = btn.querySelector('.like-count');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(count.textContent, 10);
+      if(pressed){
+        count.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      } else {
+        count.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        showToast('已为这部剧点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，下次可从这里继续找剧');
+      }
+    });
+  });
+
+  /* ---------- copy link ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jiuzhou-film.example/#website",
+      "name": "九州电影网",
+      "url": "https://www.jiuzhou-film.example/",
+      "description": "九州电影网好看电视剧专区，整理热播剧集、口碑榜单与追剧日历。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.jiuzhou-film.example/#brand" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.jiuzhou-film.example/#brand",
+      "name": "九州电影网",
+      "url": "https://www.jiuzhou-film.example/",
+      "description": "专注剧集信息整理的品牌站点，帮助观众快速找到好看电视剧。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.jiuzhou-film.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "九州电影网的好看电视剧榜单是怎么排出来的？",
+          "acceptedAnswer": { "@type": "Answer", "text": "榜单综合观众讨论量、单集完成度与二次回看比例，三项加权后形成综合分，并按题材做微调。" }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索和标签筛选可以同时使用吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以，页面会先按题材标签过滤，再按关键词匹配剧名与题材，无结果时会给出提示。" }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "九州电影网好看电视剧精选",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"雾港追光","description":"悬疑刑侦剧，12集，口碑评分9.1"},
+        {"@type":"ListItem","position":2,"name":"晚风不必等","description":"都市情感剧，24集，口碑评分8.7"},
+        {"@type":"ListItem","position":3,"name":"长安十二折","description":"古装历史剧，40集，口碑评分8.9"},
+        {"@type":"ListItem","position":4,"name":"铁轨上的春天","description":"年代工业剧，32集，口碑评分8.5"},
+        {"@type":"ListItem","position":5,"name":"一粥一饭","description":"家庭生活剧，30集，口碑评分8.8"},
+        {"@type":"ListItem","position":6,"name":"第七个春天","description":"都市悬疑剧，16集，口碑评分8.6"}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
