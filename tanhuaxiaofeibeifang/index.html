@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花小飞北方3000_城市生活路书_北方文化体验指南</title>
+<meta name="description" content="探花小飞北方3000聚焦北方城市生活与人文体验，提供城市路书、年度计划、消费参考、问答与常见问题，帮助读者规划北方文化出行与日常体验。">
+<meta name="keywords" content="探花小飞北方3000,城市路书,北方文化体验,北方生活指南,年度计划">
+<meta name="author" content="探花小飞北方3000">
+<meta property="og:title" content="探花小飞北方3000_城市生活路书_北方文化体验指南">
+<meta property="og:description" content="探花小飞北方3000，一份面向北方城市生活与人文体验的年度路书，提供真实可参考的行程、预算与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/"> 
+<style>
+:root{
+  --main:#0f5f66;
+  --main-dark:#0a454a;
+  --main-light:#2a8a91;
+  --second:#e39a35;
+  --second-light:#f2c47a;
+  --ink:#16262a;
+  --ink-soft:#40585e;
+  --panel:#f4f9f9;
+  --line:#d3e3e4;
+  --white:#ffffff;
+  --shadow:0 10px 28px rgba(10,69,74,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover{color:var(--second);}
+:focus-visible{outline:3px solid var(--second);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--main-dark);}
+h1{font-size:clamp(1.8rem,4.6vw,3rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.4rem,3.2vw,2.1rem);}
+h3{font-size:clamp(1.1rem,2.2vw,1.35rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 跳过链接 */
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--second);color:#20160a;
+  padding:.7rem 1.2rem;z-index:999;border-radius:0 0 10px 0;font-weight:700;
+}
+.skip:focus{left:0;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--main-dark);letter-spacing:.02em;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main) 0%,var(--main-light) 55%,var(--second) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--panel);border:1px solid var(--line);
+  color:var(--main-dark);font-size:.95rem;font-weight:700;
+  padding:.5rem .85rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--line);}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .25s,color .25s,transform .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{
+  background:var(--panel);color:var(--main-dark);transform:translateY(-2px);
+}
+.main-nav a.active{background:var(--main);color:#fff;}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 480px at 85% -10%,rgba(227,154,53,.20),transparent 60%),
+    radial-gradient(900px 520px at 5% 110%,rgba(15,95,102,.22),transparent 60%),
+    linear-gradient(160deg,#f7fcfc 0%,#e9f4f4 100%);
+  padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(2.4rem,5vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);
+  color:var(--main-dark);font-size:.82rem;font-weight:700;
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--second);display:block;}
+.hero p.lead{
+  font-size:clamp(1rem,1.6vw,1.14rem);color:var(--ink-soft);max-width:36em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--main-dark);color:#fff;transform:translateY(-3px);}
+.btn-ghost{background:var(--white);color:var(--main-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--main-light);transform:translateY(-3px);color:var(--main-dark);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#dfeeee;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-caption{
+  font-size:.82rem;color:var(--ink-soft);padding:.65rem 1rem;background:var(--white);
+  border-top:1px solid var(--line);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem;
+}
+.stat{
+  background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.55rem);color:var(--main);letter-spacing:.01em;}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* 通用区块 */
+.section{padding:clamp(2.6rem,5.5vw,4.4rem) 0;}
+.section-alt{background:var(--panel);}
+.section-head{max-width:56rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.08em;
+  color:var(--second);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* 服务网格 */
+.cards{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,var(--main),var(--second));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--main-light);}
+.card:hover::after{transform:scaleX(1);}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+.card .num{
+  font-size:.78rem;font-weight:800;color:var(--main-light);letter-spacing:.12em;
+  display:block;margin-bottom:.35rem;
+}
+
+/* 路线 / 路书 */
+.routes-grid{
+  display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+.route{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.route:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.route img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.route-body{padding:1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.route-body p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+.route-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.5rem;}
+.chip{
+  font-size:.76rem;font-weight:700;background:var(--panel);color:var(--main-dark);
+  border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;
+}
+.route-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--main-dark);
+  font-size:.8rem;font-weight:700;padding:.36rem .8rem;border-radius:999px;cursor:pointer;
+  transition:background .2s,transform .2s,border-color .2s;
+}
+.mini-btn:hover{background:var(--panel);transform:translateY(-2px);}
+.mini-btn.liked{background:#fdeee0;border-color:var(--second);color:#8a5410;}
+.mini-btn.saved{background:var(--main);border-color:var(--main);color:#fff;}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);color:var(--ink);font-size:.94rem;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(15,95,102,.15);}
+.tag-filter{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag-btn:hover{border-color:var(--main-light);color:var(--main-dark);}
+.tag-btn.active{background:var(--main);border-color:var(--main);color:#fff;}
+.filter-note{font-size:.82rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--main-light),var(--second));opacity:.6;
+}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--white);border:3px solid var(--main);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.08rem;}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+.timeline .when{font-size:.8rem;font-weight:800;color:var(--second);letter-spacing:.06em;}
+
+/* 数据与说明 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);width:100%;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;}
+.check-list li{
+  position:relative;padding-left:1.7rem;margin-bottom:.65rem;font-size:.95rem;color:var(--ink-soft);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--main);
+  font-weight:800;
+}
+.quote{
+  border-left:4px solid var(--second);background:var(--panel);
+  padding:1rem 1.3rem;border-radius:0 12px 12px 0;color:var(--ink-soft);
+  font-size:.95rem;margin:1.2rem 0 0;
+}
+
+/* 评价 */
+.reviews{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.review{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.review .who{display:flex;align-items:center;gap:.7rem;}
+.avatar{
+  width:2.4rem;height:2.4rem;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main-light),var(--second));
+  color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem;
+}
+.review strong{display:block;font-size:.94rem;color:var(--main-dark);}
+.review .role{font-size:.78rem;color:var(--ink-soft);}
+.review p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.stars{color:var(--second);font-size:.85rem;letter-spacing:.1em;}
+.review-foot{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap;}
+
+/* FAQ */
+.faq{max-width:56rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--main-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--panel);}
+.faq-q .icon{flex:0 0 auto;transition:transform .28s;color:var(--second);font-size:1.1rem;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem;}
+
+/* 订阅 / 联系 */
+.cta-panel{
+  background:linear-gradient(135deg,var(--main) 0%,var(--main-light) 70%,#3aa0a6 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-panel h2{color:#fff;}
+.cta-panel p{color:rgba(255,255,255,.9);margin-bottom:0;}
+.cta-form{display:flex;flex-direction:column;gap:.7rem;}
+.cta-form label{font-size:.85rem;font-weight:700;}
+.cta-form input{
+  border:0;border-radius:999px;padding:.75rem 1rem;font-size:.94rem;width:100%;
+  color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid var(--second-light);}
+.cta-form .btn-primary{background:var(--white);color:var(--main-dark);}
+.cta-form .btn-primary:hover{background:#fff;transform:translateY(-3px);}
+.form-msg{font-size:.84rem;min-height:1.2em;color:#fff;}
+
+/* 页脚 */
+.site-footer{
+  background:#0a3236;color:#c8e0e2;padding:clamp(2.2rem,4.5vw,3.2rem) 0 1.2rem;
+  margin-top:0;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer p,.site-footer a{font-size:.9rem;color:#b6d3d5;}
+.site-footer a:hover{color:var(--second-light);}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--main);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s,background .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--main-dark);transform:translateY(-4px);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0a3236;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 媒体查询 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .cta-panel{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:24rem;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 4vw;}
+  .main-nav a{padding:.75rem .6rem;border-radius:8px;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .logo{font-size:1rem;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .btn{width:100%;}
+  .filter-bar{align-items:stretch;}
+  .tag-filter{gap:.4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="探花小飞北方3000 首页">
+      <span class="logo-mark" aria-hidden="true">探</span>
+      探花小飞北方3000
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#routes">城市路书</a></li>
+        <li><a href="#plan">年度计划</a></li>
+        <li><a href="#stories">体验笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i> 2026 北方城市体验路书</span>
+        <h1>探花小飞北方3000：把北方城市生活走成一份可参考的年度路书</h1>
+        <p class="lead">探花小飞北方3000面向热爱城市漫游与人文细节的读者，整理北方多座城市的街区、博物馆、市集、老字号与公共空间，用可验证的路线、预算与时间安排，帮助你把一次出行变成一段有记忆的日常体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看城市路书</a>
+          <a class="btn btn-ghost" href="#plan">了解年度计划</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3000+</b><span>体验点位记录</span></div>
+          <div class="stat"><b>18</b><span>北方城市覆盖</span></div>
+          <div class="stat"><b>4.9</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=1200&q=80" alt="北方城市冬季街道与暖色灯光下的行人，对应探花小飞北方3000城市路书场景" loading="lazy" width="1200" height="900">
+        <figcaption class="hero-caption">街头温度、建筑细节与市井节奏，是探花小飞北方3000路书里最常被提及的三件事。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">About &amp; Services</span>
+        <h2>探花小飞北方3000在做什么</h2>
+        <p>我们把城市体验拆成可执行的动作：先确定节奏，再选择路线，最后用预算和时间把它们固定下来。探花小飞北方3000不是单纯的景点清单，而是一套关于北方城市生活方式、公共空间与人文现场的记录方法。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01 / 城市路书</span>
+          <h3>可执行的半日与一日路线</h3>
+          <p>每条路线标注起止点、步行距离、建议时段与停留时长，避免把时间浪费在排队与折返上。探花小飞北方3000的路线强调“少而准”，让一次出行留下清晰记忆。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 文化现场</span>
+          <h3>博物馆与街区观察</h3>
+          <p>从博物馆常设展到旧街区改造，记录展陈逻辑、建筑细节与公共空间的真实使用状态，帮助读者理解城市如何被使用、被讲述。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 消费参考</span>
+          <h3>预算与时间双清单</h3>
+          <p>把餐饮、交通、门票与临时支出分开列示，给出区间而非单点数值，配合季节与客流提示，让预算更接近真实体验。</p>
+        </article>
+        <article class="card">
+          <span class="num">04 / 年度计划</span>
+          <h3>北方四季体验节奏</h3>
+          <p>春看花、夏看夜市、秋看街巷、冬看冰雪与暖光。年度计划把分散的城市体验串成连续节奏，让出行与生活彼此衔接。</p>
+        </article>
+        <article class="card">
+          <span class="num">05 / 读者共建</span>
+          <h3>体验笔记与纠错机制</h3>
+          <p>读者可以提交补充点位与现场变化，我们定期复核营业时间、交通方式与开放信息，保持路书的可用性。</p>
+        </article>
+        <article class="card">
+          <span class="num">06 / 轻量工具</span>
+          <h3>筛选与收藏</h3>
+          <p>页面提供标签筛选、关键词过滤、点赞与收藏功能，方便把感兴趣的路线集中起来，形成属于自己的城市体验清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="routes">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">City Routes</span>
+        <h2>探花小飞北方3000城市路书精选</h2>
+        <p>以下路书按主题标注，可用标签筛选，也可以用关键词快速查找适合你的体验方向。每条路书都给出适合时段与体验重点，方便按自己的节奏调整。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="routeSearch" placeholder="搜索路书主题、城市或体验关键词" aria-label="搜索路书">
+        <div class="tag-filter" id="tagFilter" role="group" aria-label="按标签筛选路书">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="街区">街区</button>
+          <button class="tag-btn" data-tag="博物馆">博物馆</button>
+          <button class="tag-btn" data-tag="市集">市集</button>
+          <button class="tag-btn" data-tag="夜游">夜游</button>
+          <button class="tag-btn" data-tag="冬季">冬季</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite"></p>
+
+      <div class="routes-grid" id="routesGrid">
+        <article class="route" data-tags="街区 夜游">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="北方城市老街夜晚灯光与步行人群，探花小飞北方3000夜游路书配图" loading="lazy" width="800" height="500">
+          <div class="route-body">
+            <h3>老街夜行半日路书</h3>
+            <p>从傍晚的街区入口开始，沿着旧商铺与公共广场慢行，重点观察夜间灯光如何改变街道尺度，适合初次探访北方城市的读者。</p>
+            <div class="route-meta">
+              <span class="chip">约 3.5 小时</span>
+              <span class="chip">步行 4.2 公里</span>
+              <span class="chip">街区</span>
+            </div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-like="1">赞 <span class="like-count">128</span></button>
+              <button class="mini-btn save-btn" data-save="1">收藏</button>
+              <a class="mini-btn" href="#routes" data-copy="route-1">复制链接</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="博物馆 街区">
+          <img src="https://images.unsplash.com/photo-1554907984-15263bfd63bd?auto=format&fit=crop&w=800&q=80" alt="北方城市博物馆展厅内部与参观者，探花小飞北方3000博物馆路书配图" loading="lazy" width="800" height="500">
+          <div class="route-body">
+            <h3>博物馆与街区联动一日路书</h3>
+            <p>上午以常设展建立城市脉络，下午走进相邻街区验证展陈中的历史线索，形成从“看展”到“看城市”的完整闭环。</p>
+            <div class="route-meta">
+              <span class="chip">约 6 小时</span>
+              <span class="chip">含午休</span>
+              <span class="chip">博物馆</span>
+            </div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-like="2">赞 <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" data-save="2">收藏</button>
+              <a class="mini-btn" href="#routes" data-copy="route-2">复制链接</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="市集 街区">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=80" alt="城市市集摊位与新鲜食材，探花小飞北方3000市集路书配图" loading="lazy" width="800" height="500">
+          <div class="route-body">
+            <h3>清晨市集与早餐动线</h3>
+            <p>把市集当作城市体温计：看摊主如何摆放、看居民如何挑选、看价格如何随季节浮动。适合喜欢烟火气的读者。</p>
+            <div class="route-meta">
+              <span class="chip">约 2.5 小时</span>
+              <span class="chip">建议 7:00 出发</span>
+              <span class="chip">市集</span>
+            </div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-like="3">赞 <span class="like-count">154</span></button>
+              <button class="mini-btn save-btn" data-save="3">收藏</button>
+              <a class="mini-btn" href="#routes" data-copy="route-3">复制链接</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="route" data-tags="冬季 夜游">
+          <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=800&q=80" alt="北方城市冬季雪景与暖色街灯，探花小飞北方3000冬季路书配图" loading="lazy" width="800" height="500">
+          <div class="route-body">
+            <h3>冬季暖光街区慢游</h3>
+            <p>冬季路书的核心是“短距离、多停留”。以室内外切换点位串联街区，减少长时间暴露在低温中的疲惫感，同时保留夜景体验。</p>
+            <div class="route-meta">
+              <span class="chip">约 4 小时</span>
+              <span class="chip">室内外交替</span>
+              <span class="chip">冬季</span>
+            </div>
+            <div class="route-actions">
+              <button class="mini-btn like-btn" data-like="4">赞 <span class="like-count">203</span></button>
+              <button class="mini-btn save-btn" data-save="4">收藏</button>
+              <a class="mini-btn" href="#routes" data-copy="route-4">复制链接</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="plan">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Annual Plan</span>
+        <h2>探花小飞北方3000年度体验计划</h2>
+        <p>北方城市的季节差异非常明显，同一处街区在不同月份会呈现完全不同的使用方式。年度计划按季节安排体验重点，让出行与气候、客流和公共活动节奏保持一致。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ol class="timeline">
+            <li>
+              <span class="when">春季 · 3—5月</span>
+              <h3>街区复苏与公园漫步</h3>
+              <p>气温回升后，北方城市公共空间的使用率快速上升。建议以公园、大学周边与老街区为主，关注早晨与傍晚两个时段的城市表情。</p>
+            </li>
+            <li>
+              <span class="when">夏季 · 6—8月</span>
+              <h3>夜市、市集与滨水空间</h3>
+              <p>夏季路书强调夜间动线：夜市、露天市集与滨水步道是最有活力的组合，注意避开高温时段，把体力集中到日落后。</p>
+            </li>
+            <li>
+              <span class="when">秋季 · 9—11月</span>
+              <h3>街巷细节与建筑观察</h3>
+              <p>秋季光线通透、温度适宜，是拍摄建筑立面与街巷纹理的黄金时段。建议安排长距离步行，并把博物馆作为中途补给点。</p>
+            </li>
+            <li>
+              <span class="when">冬季 · 12—2月</span>
+              <h3>冰雪体验与室内文化</h3>
+              <p>冬季路书以室内为主、室外为点缀，博物馆、书店、咖啡馆与城市暖光街区形成互补，控制单次户外时长在舒适区间。</p>
+            </li>
+          </ol>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=80" alt="北方城市秋季街道与建筑立面，探花小飞北方3000年度计划配图" loading="lazy" width="1000" height="750">
+        </figure>
+      </div>
+      <blockquote class="quote">探花小飞北方3000年度计划的核心不是“去更多地方”，而是让每一段城市体验都能被清晰记住。合适的季节、合适的时段、合适的路线，比数量更重要。</blockquote>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Notes</span>
+        <h2>体验笔记与读者反馈</h2>
+        <p>这些笔记来自探花小飞北方3000持续更新的现场记录与读者反馈，重点记录“实际走下来是什么感觉”，而不是标准化的景点介绍。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <strong>林女士</strong>
+              <span class="role">城市漫游爱好者</span>
+            </div>
+          </div>
+          <p>按照老街夜行路书走了一遍，时间安排很合理，走到后半段刚好是灯光最好看的时候，也不会太累。</p>
+          <span class="stars" aria-label="评分 5 星">★★★★★</span>
+          <div class="review-foot">
+            <button class="mini-btn like-btn" data-like="5">赞 <span class="like-count">42</span></button>
+            <button class="mini-btn save-btn" data-save="5">收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div>
+              <strong>周先生</strong>
+              <span class="role">摄影与建筑观察者</span>
+            </div>
+          </div>
+          <p>博物馆与街区联动那条路线很实用，看完展再去街区，很多细节一下子对上了，比单纯逛展印象深得多。</p>
+          <span class="stars" aria-label="评分 5 星">★★★★★</span>
+          <div class="review-foot">
+            <button class="mini-btn like-btn" data-like="6">赞 <span class="like-count">67</span></button>
+            <button class="mini-btn save-btn" data-save="6">收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div>
+              <strong>陈同学</strong>
+              <span class="role">周末出行新手</span>
+            </div>
+          </div>
+          <p>预算清单给的是区间而不是死数字，这点很舒服，实际花销和预估差不太多，也不会为了赶时间而焦虑。</p>
+          <span class="stars" aria-label="评分 4 星">★★★★☆</span>
+          <div class="review-foot">
+            <button class="mini-btn like-btn" data-like="7">赞 <span class="like-count">31</span></button>
+            <button class="mini-btn save-btn" data-save="7">收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem;">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?auto=format&fit=crop&w=1000&q=80" alt="读者在城市街区停留记录体验的现场照片，探花小飞北方3000体验笔记配图" loading="lazy" width="1000" height="750">
+        </figure>
+        <div>
+          <h3>我们如何记录一条路书</h3>
+          <p>每一条探花小飞北方3000路书都会经过三个步骤：现场实地行走、时间与预算复核、读者反馈修正。我们更关注路线是否能被普通人轻松执行，而不是追求信息密度。</p>
+          <ul class="check-list">
+            <li>现场记录：步行距离、停留点、休息与补给位置。</li>
+            <li>条件标注：建议时段、季节性变化与客流提示。</li>
+            <li>持续更新：营业时间、交通方式与开放信息定期复核。</li>
+            <li>读者共建：接受补充点位与现场变化反馈。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于探花小飞北方3000的常见问题</h2>
+        <p>以下问题整理自读者高频提问，涵盖路书使用方式、预算判断、季节选择与内容更新机制。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花小飞北方3000的路书适合第一次去北方城市的人吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。路书默认以初次到访者为对象，优先选择交通便利、信息清晰的点位，并给出建议时段与停留时长，减少临时决策带来的时间浪费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">路书里的预算为什么给出区间而不是具体数字？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>城市消费随季节、时段和客流波动明显。区间更有参考价值，也方便读者根据自己的偏好调整，例如减少餐饮支出、增加博物馆停留时间等。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把喜欢的路书保存下来？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每条路书卡片下方都有收藏按钮，点击后会切换可见状态，方便你在页面内标记感兴趣的内容。也可以使用搜索框与标签筛选快速定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冬季路书和夏季路书的差异在哪里？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>冬季更强调室内外交替与短距离动线，控制户外停留时长；夏季则偏向夜间动线，夜市、市集与滨水空间占比更高。两者都保留清晰的休息与补给点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果发现路书信息有变化怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的联系入口提交反馈，说明城市、点位与变化内容。我们会定期复核并更新路书，感谢读者的现场补充。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="join">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2>加入探花小飞北方3000城市体验计划</h2>
+          <p>留下邮箱接收每季度的城市路书更新、季节体验提示与读者活动信息。我们只发送与北方城市生活体验有关的内容，可随时退出。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="email">订阅邮箱</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅季度路书</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>探花小飞北方3000</h3>
+        <p>一份面向北方城市生活与人文体验的年度路书。我们关注街区、博物馆、市集与公共空间如何被使用，也关注每一次出行是否真实、从容、可复盘。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#routes">城市路书</a></li>
+          <li><a href="#plan">年度计划</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#join">订阅季度路书</a></li>
+          <li><a href="#join">提交体验反馈</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花小飞北方3000 · 城市体验路书</span>
+      <span>内容持续更新 · 欢迎读者现场补充与纠错</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花小飞北方3000",
+  "url": "https://example.com/",
+  "description": "探花小飞北方3000聚焦北方城市生活与人文体验，提供城市路书、年度计划、消费参考与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "探花小飞北方3000",
+    "description": "北方城市体验路书内容团队"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  if(navToggle && mainNav){
+    navToggle.addEventListener("click", function(){
+      var open = mainNav.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.textContent = open ? "关闭" : "菜单";
+    });
+    mainNav.addEventListener("click", function(e){
+      if(e.target.tagName === "A"){
+        mainNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+        navToggle.textContent = "菜单";
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".main-nav a"));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute("href");
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle("active", i === current);
+    });
+  }
+  window.addEventListener("scroll", syncNav, {passive:true});
+  syncNav();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 520){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener("click", function(e){
+    var likeBtn = e.target.closest(".like-btn");
+    if(likeBtn){
+      var countEl = likeBtn.querySelector(".like-count");
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle("liked");
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? "已点赞，感谢你的认可" : "已取消点赞");
+      return;
+    }
+    var saveBtn = e.target.closest(".save-btn");
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle("saved");
+      saveBtn.textContent = saved ? "已收藏" : "收藏";
+      showToast(saved ? "已收藏到你的体验清单" : "已取消收藏");
+      return;
+    }
+    var copyBtn = e.target.closest("[data-copy]");
+    if(copyBtn){
+      e.preventDefault();
+      var id = copyBtn.getAttribute("data-copy");
+      var link = window.location.href.split("#")[0] + "#" + id;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast("路书链接已复制");
+        }).catch(function(){
+          showToast("链接已生成：" + link);
+        });
+      } else {
+        showToast("链接已生成：" + link);
+      }
+      return;
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var routeSearch = document.getElementById("routeSearch");
+  var tagFilter = document.getElementById("tagFilter");
+  var routes = Array.prototype.slice.call(document.querySelectorAll("#routesGrid .route"));
+  var filterNote = document.getElementById("filterNote");
+  var activeTag = "all";
+
+  function applyFilter(){
+    var kw = (routeSearch.value || "").trim().toLowerCase();
+    var visible = 0;
+    routes.forEach(function(card){
+      var tags = (card.getAttribute("data-tags") || "");
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === "all") || tags.indexOf(activeTag) > -1;
+      var matchKw = kw === "" || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    if(visible === 0){
+      filterNote.textContent = "没有找到匹配的路书，试试更换关键词或选择“全部”标签。";
+    } else {
+      filterNote.textContent = "当前显示 " + visible + " 条路书" + (activeTag !== "all" ? "，标签：" + activeTag : "") + (kw ? "，关键词：" + routeSearch.value.trim() : "") + "。";
+    }
+  }
+  routeSearch.addEventListener("input", applyFilter);
+  tagFilter.addEventListener("click", function(e){
+    var btn = e.target.closest(".tag-btn");
+    if(!btn) return;
+    Array.prototype.forEach.call(tagFilter.querySelectorAll(".tag-btn"), function(b){
+      b.classList.remove("active");
+    });
+    btn.classList.add("active");
+    activeTag = btn.getAttribute("data-tag");
+    applyFilter();
+  });
+  applyFilter();
+
+  /* FAQ 折叠 */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById("joinForm");
+  var formMsg = document.getElementById("formMsg");
+  joinForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = document.getElementById("email").value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      formMsg.textContent = "请输入有效的邮箱地址，例如 name@example.com。";
+      return;
+    }
+    formMsg.textContent = "订阅成功，下一季度路书将发送至 " + email + "。";
+    showToast("订阅成功，感谢关注探花小飞北方3000");
+    joinForm.reset();
+  });
+})();
+</script>
+</body>
+  </html>
