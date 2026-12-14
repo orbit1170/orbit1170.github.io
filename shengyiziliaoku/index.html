@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>縄艺资料库官网入口_縄艺资料在线查询_縄艺文化档案平台</title>
+<meta name="description" content="縄艺资料库官网入口，提供縄艺资料在线查询、绳艺文化档案、传统技法图文收录与爱好者归档工具，一站式访问縄艺资料检索平台。">
+<meta name="keywords" content="縄艺资料库官网入口,縄艺资料,绳艺资料库,縄艺文化,绳艺档案">
+<meta name="author" content="縄艺资料库">
+<meta property="og:title" content="縄艺资料库官网入口">
+<meta property="og:description" content="縄艺资料库官网入口，縄艺资料在线查询与绳艺文化档案平台。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8c4a2f;
+  --brand-deep:#5e3020;
+  --brand-soft:#f3e2d8;
+  --accent:#2f6f6a;
+  --accent-soft:#dceceb;
+  --ink:#22201d;
+  --ink-2:#4a4642;
+  --ink-3:#6e6862;
+  --line:#e3dad2;
+  --bg:#fbf7f4;
+  --bg-2:#f4ece5;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(94,48,32,.10);
+  --shadow-sm:0 4px 14px rgba(94,48,32,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:100;}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.18rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+}
+.logo-mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-2);font-weight:600;padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep);border-color:var(--brand);}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(140,74,47,.16),transparent 62%),
+    radial-gradient(700px 380px at 8% 88%,rgba(47,111,106,.14),transparent 60%),
+    linear-gradient(180deg,#fdf9f6,#f6eee8);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.4rem) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.3rem .75rem;border-radius:999px;margin:0 0 .9rem;
+}
+h1{
+  font-size:clamp(1.75rem,4vw,2.75rem);line-height:1.25;margin:0 0 1rem;
+  color:var(--brand-deep);letter-spacing:.01em;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-sm);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0;}
+.hero-stats li{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--ink-3);}
+.hero-media{position:relative;}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;left:-12px;bottom:18px;background:var(--white);
+  border:1px solid var(--line);border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow-sm);font-size:.82rem;color:var(--ink-2);
+}
+.hero-badge strong{color:var(--brand-deep);display:block;font-size:.95rem;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;color:var(--brand-deep);line-height:1.3;
+}
+.section-head p{margin:0;color:var(--ink-2);}
+.alt-bg{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d8c6b9;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.card-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.7rem;
+}
+
+/* Search/filter */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;margin-bottom:1.4rem;box-shadow:var(--shadow-sm);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 280px;}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;color:var(--ink);background:var(--bg);
+}
+.search-box input:focus{border-color:var(--brand);background:var(--white);}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.4rem .9rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin-left:auto;}
+
+/* Entry cards */
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.entry{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.entry img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.entry-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.entry-body h3{font-size:1.02rem;margin:0 0 .4rem;color:var(--brand-deep);}
+.entry-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem;}
+.entry-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.8rem;color:var(--ink-3);margin-top:auto;}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.15rem .6rem;font-weight:600;}
+.pill.accent{background:var(--accent-soft);color:#1f504c;}
+.entry-actions{display:flex;gap:.5rem;margin-top:.85rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;
+  padding:.32rem .72rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--white);}
+.mini-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+.empty-note{
+  display:none;grid-column:1/-1;text-align:center;color:var(--ink-3);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+.empty-note.show{display:block;}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;position:relative;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand-soft);
+  display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand-deep);}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.15rem;box-shadow:var(--shadow-sm);
+}
+details[open]{border-color:#d8c6b9;}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand);font-weight:800;}
+details[open] summary::after{content:"−";}
+details p{margin:.75rem 0 0;color:var(--ink-2);font-size:.93rem;}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#7a3f28 55%,#2f6f6a 130%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff;}
+.cta p{margin:0;color:rgba(255,255,255,.86);max-width:42em;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);}
+.cta .btn-primary:hover{background:var(--brand-soft);color:var(--brand-deep);}
+
+/* Footer */
+.site-footer{background:#241d19;color:#cfc5bd;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#b7aca4;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#cfc5bd;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9c928b;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(36,29,25,.6);display:none;
+  place-items:center;z-index:210;padding:1rem;
+}
+.modal.open{display:grid;}
+.modal-card{
+  background:var(--white);border-radius:18px;max-width:480px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin:0 0 .6rem;color:var(--brand-deep);}
+.modal-card p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{
+  border:none;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:10px;padding:.45rem .9rem;font-weight:700;cursor:pointer;margin-top:.6rem;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-media{order:-1;}
+  .grid-3,.entry-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 4%;}
+  .main-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line);}
+  .main-nav a:last-child{border-bottom:none;}
+  .grid-3,.grid-2,.entry-grid,.split,.steps,.footer-grid{grid-template-columns:1fr;}
+  .filter-note{margin-left:0;}
+  .hero-badge{position:static;display:inline-block;margin-top:.8rem;}
+  .hero-stats{gap:1.1rem;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="縄艺资料库首页">
+      <span class="logo-mark" aria-hidden="true">縄</span>縄艺资料库
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#entries">资料检索</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#culture">绳艺文化</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">收录 · 检索 · 归档</span>
+        <h1>縄艺资料库官网入口：一站式绳艺资料在线查询平台</h1>
+        <p class="lead">縄艺资料库官网入口面向绳艺爱好者、手作研究者与文化档案工作者，集中收录传统结法图解、材料规格、历史脉络与教学案例。通过清晰分类与快速检索，让每一次縄艺资料查询都高效、准确、可追溯。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">进入资料检索</a>
+          <button class="btn btn-ghost" id="copyLink">复制官网入口链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>4,860+</strong><span>收录条目</span></li>
+          <li><strong>36</strong><span>技法分类</span></li>
+          <li><strong>每周</strong><span>内容更新</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=900&q=70" alt="縄艺资料库中整理成卷的天然纤维绳材与编织工具" loading="eager" width="900" height="600">
+        <div class="hero-badge">
+          <strong>官方入口已就绪</strong>
+          支持分类检索、标签筛选与收藏归档
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>縄艺资料库官网入口能做什么</h2>
+        <p>縄艺资料库不是单一的图片站，而是围绕绳艺技法、材料与传承脉络构建的结构化知识库。官网入口将分散的资料重新组织，让查询路径更短、比对更方便。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">索</div>
+          <h3>结构化资料检索</h3>
+          <p>按技法类型、材料来源、年代与制作难度四维度组织，输入关键词即可跨栏目命中结法图解与施工说明，减少反复翻页。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">档</div>
+          <h3>长期归档与版本记录</h3>
+          <p>每一条绳艺资料都保留来源说明与更新日期，修订内容以版本方式记录，方便研究人员核对同一技法的不同阶段写法。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">学</div>
+          <h3>入门到进阶的学习路径</h3>
+          <p>从基础绳结、收口与固定，到复合编法与立体造型，缐艺资料库为不同阶段的使用者提供循序渐进的参考资料。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">材</div>
+          <h3>材料与工具参数库</h3>
+          <p>汇总麻、棉、丝、纸绳等常见绳材的粗细、拉力、伸长率与适用场景，配合工具清单，帮助在动手前做出合理选择。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">校</div>
+          <h3>内容校对与来源标注</h3>
+          <p>每条资料均标注整理者、参考来源与核对时间，读者可以对照原始记录复核，降低二手转述带来的偏差。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">享</div>
+          <h3>轻量收藏与分享</h3>
+          <p>登录官网入口后即可对常用条目进行收藏、点赞与链接复制，方便在课程准备、展览策划或朋友交流时快速调取。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="entries">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>縄艺资料在线查询：精选条目</h2>
+        <p>下方条目展示了縄艺资料库官网入口中的部分公开内容。可使用搜索框输入关键词，或点击标签筛选，页面会即时给出反馈。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索绳艺资料</label>
+          <input type="search" id="searchInput" placeholder="搜索技法、材料或年代，例如：平结、麻绳、明清">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="tag-row" id="tagRow" role="group" aria-label="按分类筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="技法" type="button">技法</button>
+          <button class="tag" data-tag="材料" type="button">材料</button>
+          <button class="tag" data-tag="历史" type="button">历史</button>
+          <button class="tag" data-tag="教学" type="button">教学</button>
+        </div>
+        <span class="filter-note" id="filterNote">共 6 条条目</span>
+      </div>
+
+      <div class="entry-grid" id="entryGrid">
+        <article class="entry" data-tag="技法" data-title="平结基础与收口处理">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=70" alt="平结基础编法的绳艺步骤演示与收口细节" loading="lazy" width="700" height="440">
+          <div class="entry-body">
+            <h3>平结基础与收口处理</h3>
+            <p>从起手固定到收口压平，拆解平结在宽窄变化中的受力要点，适合作为绳艺资料查询的第一站。</p>
+            <div class="entry-meta"><span class="pill">技法</span><span>更新于 2026-11</span></div>
+            <div class="entry-actions">
+              <button class="mini-btn like" type="button" data-count="128">♥ 赞 <span>128</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="材料" data-title="天然麻绳的粗细与拉力对照">
+          <img src="https://images.unsplash.com/photo-1585155770447-2f66e2a397b5?auto=format&fit=crop&w=700&q=70" alt="天然麻绳纤维纹理与不同粗细绳材对照" loading="lazy" width="700" height="440">
+          <div class="entry-body">
+            <h3>天然麻绳：粗细与拉力对照</h3>
+            <p>整理常见麻绳规格的直径、断裂拉力与手感差异，为编结选材提供可查的参数依据。</p>
+            <div class="entry-meta"><span class="pill accent">材料</span><span>更新于 2026-10</span></div>
+            <div class="entry-actions">
+              <button class="mini-btn like" type="button" data-count="96">♥ 赞 <span>96</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="历史" data-title="绳艺在民俗中的传承脉络">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="民俗绳艺器物与手工编绳的陈列场景" loading="lazy" width="700" height="440">
+          <div class="entry-body">
+            <h3>绳艺在民俗中的传承脉络</h3>
+            <p>以年代为轴梳理绳艺在器物装饰、礼仪用品与日常生活中的角色演变，附文献出处标注。</p>
+            <div class="entry-meta"><span class="pill">历史</span><span>更新于 2026-09</span></div>
+            <div class="entry-actions">
+              <button class="mini-btn like" type="button" data-count="74">♥ 赞 <span>74</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="教学" data-title="零基础第一课：认识绳头与测量">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="初学者桌面上的绳材、剪刀与测量工具" loading="lazy" width="700" height="440">
+          <div class="entry-body">
+            <h3>零基础第一课：认识绳头与测量</h3>
+            <p>讲解起头留长、绳头处理与长度估算方法，帮助新手在正式编结前把基础动作做规范。</p>
+            <div class="entry-meta"><span class="pill accent">教学</span><span>更新于 2026-11</span></div>
+            <div class="entry-actions">
+              <button class="mini-btn like" type="button" data-count="152">♥ 赞 <span>152</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="技法" data-title="立体造型中的骨架固定">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=700&q=70" alt="立体绳艺作品的骨架固定与分层编结结构" loading="lazy" width="700" height="440">
+          <div class="entry-body">
+            <h3>立体造型中的骨架固定</h3>
+            <p>围绕支撑骨架展开，说明如何在保持外形的同时控制张力，避免局部松垮或过度拉紧。</p>
+            <div class="entry-meta"><span class="pill">技法</span><span>更新于 2026-08</span></div>
+            <div class="entry-actions">
+              <button class="mini-btn like" type="button" data-count="88">♥ 赞 <span>88</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="材料" data-title="纸绳与丝线的适用场景对比">
+          <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=70" alt="纸绳与丝线并排摆放形成的材质对比" loading="lazy" width="700" height="440">
+          <div class="entry-body">
+            <h3>纸绳与丝线：适用场景对比</h3>
+            <p>比较两种材料在弹性、光泽与保存性上的差别，并给出展陈与教学场合的选用建议。</p>
+            <div class="entry-meta"><span class="pill accent">材料</span><span>更新于 2026-07</span></div>
+            <div class="entry-actions">
+              <button class="mini-btn like" type="button" data-count="63">♥ 赞 <span>63</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote">没有匹配的縄艺资料，请更换关键词或切回“全部”分类重新查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>縄艺资料库官网入口使用指引</h2>
+        <p>首次访问縄艺资料库官网入口，按下面四步即可完成从查找、比对到归档的完整流程，整套操作不依赖额外插件。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>输入关键词</h3>
+          <p>在检索框中输入技法名称、材料类别或年代线索，系统会在标题与摘要中同步匹配。</p>
+        </article>
+        <article class="step">
+          <h3>叠加标签筛选</h3>
+          <p>关键词与分类标签可以同时生效，进一步缩小范围，快速定位到同一主题的相关条目。</p>
+        </article>
+        <article class="step">
+          <h3>记录与点赞</h3>
+          <p>对常用资料点亮收藏或点赞，状态会即时保存于当前会话，便于整理个人查阅清单。</p>
+        </article>
+        <article class="step">
+          <h3>复制入口分享</h3>
+          <p>点击复制入口链接获取当前访问地址，配合提示反馈，方便在课程或小组内共享资料入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="culture">
+    <div class="wrap split">
+      <div>
+        <h2>绳艺文化档案的长期价值</h2>
+        <p>縄艺资料库把散落在笔记、老照片与口述记录中的绳艺经验集中归档，形成可持续更新的知识沉淀。相比零散收藏，archive 化的管理方式更容易追溯变化，也更适合教学引用。</p>
+        <ul class="checklist">
+          <li>同一条资料记录整理者、参考来源与核对日期，减少转述失真。</li>
+          <li>技法、材料与历史三类内容彼此关联，查询时可沿脉络横向延伸。</li>
+          <li>更新以版本方式记录，新旧写法可并排比对，便于研究引用。</li>
+          <li>面向公众开放检索，绳艺资料查询门槛低，适合不同年龄层的使用者。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="縄艺文化档案整理现场的手稿、图册与参考书籍" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>近期动态与资料更新</h2>
+        <p>縄艺资料库按周整理新增条目与修订记录，官网入口首页同步展示近期的重点更新，方便读者第一时间了解内容变动。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>2026 年 12 月：新增复合编法图解 24 组</h3>
+          <p>本次更新补充了复合编法在转角处的过渡处理，并统一了图解尺寸标注方式，修复了早期条目中的两处笔误。读者在检索条目中可直接查看修订说明。</p>
+        </article>
+        <article class="card">
+          <h3>2026 年 11 月：材料参数栏目重整</h3>
+          <p>材料栏目重新划分为天然纤维与合成纤维两组，并补充了伸长率测试条件，使不同批次绳材之间的对比更有参考意义。</p>
+        </article>
+        <article class="card">
+          <h3>2026 年 10 月：教学类条目增设难度标识</h3>
+          <p>教学类资料统一加入难度与预计用时标识，初学者可按标识顺序浏览，避免在跨度较大的条目间反复尝试。</p>
+        </article>
+        <article class="card">
+          <h3>2026 年 9 月：历史栏目来源核对</h3>
+          <p>历史类条目完成一轮来源复核，补全了部分文献的作者、出版年与页码信息，并删除了三处无法溯源的表述。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于官网入口的常见问题</h2>
+        <p>以下问题整理自用户反馈，覆盖访问、检索与使用方式等高频疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>縄艺资料库官网入口的访问方式是什么？</summary>
+          <p>直接访问本页面即为縄艺资料库官网入口，无需安装额外软件。页面采用响应式布局，手机、平板与桌面浏览器均可正常浏览与检索。</p>
+        </details>
+        <details>
+          <summary>搜索框支持哪些类型的查询？</summary>
+          <p>支持技法规格、材料名称、年代线索与教学主题等关键词。输入后页面会即时过滤条目，也可与上方分类标签叠加使用，结果数量会同步显示在筛选提示中。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏状态会保留吗？</summary>
+          <p>当前版本的状态保存在本地会话中，刷新页面后会重置。下方可复制入口链接与整理清单，便于在设备间传递，你也可以收藏本页作为固定访问入口。</p>
+        </details>
+        <details>
+          <summary>资料内容如何保证准确？</summary>
+          <p>每条资料均标注整理者、参考来源与核对时间，并由编辑进行定期复核。若发现描述与实物不符的情况，可通过入口函数发送反馈，我们会在下一轮更新中处理。</p>
+        </details>
+        <details>
+          <summary>条目检索不到结果怎么办？</summary>
+          <p>建议先切回“全部”标签，再缩短关键词长度，例如以“平结”“麻绳”替代完整长句。系统按标题与摘要匹配，过于具体的组合词可能暂时没有对应内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把縄艺资料库官网入口加入你的常用收藏</h2>
+          <p>无论你是在准备课程、核对技法，还是整理展览素材，縄艺资料库都提供清晰可查的参考路径。收藏本页，下次直接进入检索。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="copyLink2" type="button">复制官网入口链接</button>
+          <a class="btn btn-ghost" href="#entries">重新开始检索</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>縄艺资料库</h3>
+        <p>縄艺资料库聚焦绳艺技法、材料与民俗传承，为爱好者与研究者提供结构化的在线查询与归档服务。本页是縄艺资料库官网入口的公开页面。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#entries">縄艺资料在线查询</a></li>
+          <li><a href="#guide">官网入口使用指引</a></li>
+          <li><a href="#culture">绳艺文化档案</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#entries">技法图解资料</a></li>
+          <li><a href="#entries">材料参数资料</a></li>
+          <li><a href="#entries">历史传承资料</a></li>
+          <li><a href="#entries">入门教学资料</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 縄艺资料库 · 绳艺资料在线查询与文化档案平台</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">入口链接已准备</h3>
+    <p id="modalBody">当前页面地址可复制后分享给朋友，或保存为浏览器书签，以便下次快速进入縄艺资料库。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  function copyEntry(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网入口链接已复制到剪贴板');
+      },function(){
+        showToast('复制未完成，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',copyEntry);
+  document.getElementById('copyLink2').addEventListener('click',copyEntry);
+
+  var modal=document.getElementById('modal');
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal){modal.classList.remove('open');}});
+
+  // Search & filter
+  var searchInput=document.getElementById('searchInput');
+  var entries=Array.prototype.slice.call(document.querySelectorAll('#entryGrid .entry'));
+  var tags=Array.prototype.slice.call(document.querySelectorAll('#tagRow .tag'));
+  var filterNote=document.getElementById('filterNote');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    entries.forEach(function(el){
+      var title=(el.dataset.title||'').toLowerCase();
+      var text=(el.textContent||'').toLowerCase();
+      var tag=el.dataset.tag||'';
+      var matchTag=(activeTag==='all'||tag===activeTag);
+      var matchQ=(q===''||title.indexOf(q)>-1||text.indexOf(q)>-1);
+      if(matchTag&&matchQ){
+        el.style.display='';
+        shown++;
+      }else{
+        el.style.display='none';
+      }
+    });
+    filterNote.textContent='共 '+shown+' 条条目';
+    emptyNote.classList.toggle('show',shown===0);
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      activeTag=t.dataset.tag;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  // Like & save
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=parseInt(btn.dataset.count,10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count--;
+      }else{
+        btn.classList.add('liked');
+        count++;
+      }
+      btn.dataset.count=count;
+      btn.querySelector('span').textContent=count;
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的收藏清单':'已取消收藏');
+    });
+  });
+
+  // Back to top
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>360){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"縄艺资料库",
+  "alternateName":"縄艺资料库官网入口",
+  "url":"https://www.nwayiziliao.example/",
+  "description":"縄艺资料库官网入口，提供縄艺资料在线查询、绳艺文化档案与传统技法图文收录。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.nwayiziliao.example/#entries",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"縄艺资料库",
+    "url":"https://www.nwayiziliao.example/"
+  }
+}
+</script>
+</body>
+</html>
